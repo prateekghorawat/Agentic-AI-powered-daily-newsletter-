@@ -71,7 +71,7 @@ generate_newsletter_draft
 
 **1. Clone the repo**
 ```bash
-git clone https://github.com/YOUR_USERNAME/daily-brief.git
+gh repo clone prateekghorawat/Agentic-AI-powered-daily-newsletter-
 cd daily-brief
 ```
 
